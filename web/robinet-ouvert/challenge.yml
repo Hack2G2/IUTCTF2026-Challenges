@@ -1,0 +1,20 @@
+name: "Robinet ouvert"
+author: "xotak"
+category: web
+description: |-
+  Le stagiaire du crew Stay Hydrated a codé une API pour la compta de Kevin. Il jure que toutes les routes sont protégées par jeton, la doc le dit.
+
+  Ouvrez le coffre de Kevin.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+tags:
+  - very easy
+
+state: visible
+version: "0.1"

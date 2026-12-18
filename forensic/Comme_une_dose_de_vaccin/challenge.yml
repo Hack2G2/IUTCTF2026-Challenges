@@ -1,0 +1,27 @@
+
+name: "Comme une dose de vaccin"
+author: "Mistershift"
+category: forensic
+description: |
+    Nous venons de récupérer un ordinateur de l'entreprise Pfizer. Il parait que cet employé était en fait un antivax sous couverture. Montrez à l'enquêteur ce qu'il s'est passé sur ce PC.
+
+flags:
+    - IUTCTF{F1r5t_0r_S3cOnd_1njecT1on!}
+
+tags:
+    - hard
+
+files:
+    - dist/win10_Comme_une_dose_de_vaccin.tar.xz
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+version: "0.1"
+
+state: visible
+

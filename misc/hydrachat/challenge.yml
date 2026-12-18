@@ -1,0 +1,25 @@
+name: "HydraChat"
+author: "xotak"
+category: misc
+description: |-
+  Après la faille de son panel, le stagiaire du crew Stay Hydrated a tout réécrit en Go : « c'est typé et compilé, donc c'est securisé ». Voici le code source de leur nouvelle messagerie SSH.
+
+  Le flag a été découpé en trois morceaux. Kevin garde tout dans #coffre.
+
+  Connectez-vous avec n'importe quel nom d'utilisateur (sauf `kevin`).
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+tags:
+  - medium
+
+files:
+  - dist/hydrachat_source_joueurs.zip
+
+state: visible
+version: "0.1"

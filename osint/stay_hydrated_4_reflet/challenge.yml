@@ -1,0 +1,28 @@
+name: "Stay Hydrated 4 - Reflet dans le reflet"
+author: "xotak"
+category: osint
+description: |-
+  Vendredi, 15h, au même endroit. Quelle station de métro ?
+
+  Format : `IUTCTF{nom_de_station}`, en minuscules, avec des tirets bas à la place des espaces et des tirets, sans accents. Exemple : `Hôtel-de-Ville` donnerait `IUTCTF{hotel_de_ville}`.
+
+  Ne contactez pas le lieu et ne vous y rendez pas.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+flags:
+  - IUTCTF{berri_uqam}
+
+tags:
+  - hard
+
+requirements:
+  - "Stay Hydrated 3 - Levain acoustique"
+
+state: visible
+version: "0.1"

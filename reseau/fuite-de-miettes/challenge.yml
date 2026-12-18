@@ -1,0 +1,26 @@
+name: "Fuite de miettes"
+author: "Saegor"
+category: reseau
+description: |-
+  Le pare-feu de Crousti'Pain ne laisse rien sortir à part le DNS. Pourtant la recette secrète des croissants s'est retrouvée chez la boulangerie d'en face.
+
+  L'admin a fait une capture sur le réseau de la boutique. Retrouvez ce qui est sorti.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+flags:
+  - IUTCTF{l3s_m13tt3s_p4ss3nt_p4r_l3_dns}
+
+tags:
+  - medium
+
+files:
+  - dist/capture.pcap
+
+state: visible
+version: "0.1"

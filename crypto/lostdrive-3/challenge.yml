@@ -1,0 +1,37 @@
+
+name: "LostDrive 3"
+author: "Alice"
+category: crypto
+description: |- 
+  félicitation, vous le tenez bientot, nos analystes n'ont rien tiré du fichier, peut-être saurez vous mieux vous en tirer?
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 30
+  minimum: 100
+
+
+
+flags:
+  - IUTCTF{Y0u4reQuiteAbrut3}
+
+tags:
+  - medium
+
+
+requirements:
+  prerequisites:
+      - "LostDrive 2"
+  anonymize: true
+
+
+next: "LostDrive 4"
+
+state: visible
+
+version: "0.1"
+
+
+

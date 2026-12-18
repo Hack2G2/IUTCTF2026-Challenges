@@ -1,0 +1,27 @@
+name: "Ticket d’astreinte"
+author: "crazycat256"
+category: forensic
+description: |-
+  Une activité inhabituelle a été repérée sur une de nos applications.
+  L'équipe d'astreinte vous confie ses journaux HTTP.
+
+  Déterminez ce que l'intrus a découvert.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 30
+  minimum: 100
+
+flags:
+  - IUTCTF{l3_t3mps_tr4h1t_l3s_s3cr3ts}
+
+tags:
+  - easy
+
+files:
+  - dist/http-access.log
+
+state: visible
+version: "0.1"

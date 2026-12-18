@@ -1,0 +1,26 @@
+name: "1+1 = 0"
+author: "OuahLePleutre"
+category: crypto
+description: |-
+  Votre ami a récemment découvert le pouvoir du chiffrement. Cependant, vous lui précisez que tous les chiffrements ne se valent pas. Fort de votre avis, il vous met au défi de récupérer l'image (PNG) qu'il a chiffrée avec son nouveau chiffrement préféré...
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+flags:
+  - IUTCTF{X0R_15_Th3_G04T(non)}
+
+tags:
+  - easy
+
+files:
+  - dist/image_chiffre.png
+
+state: visible
+
+version: "0.1"
+

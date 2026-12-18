@@ -1,0 +1,20 @@
+name: "Genesis"
+author: "OuahLePleutre"
+category: web3
+description: |-
+  Voici une introduction aux smart contracts. Appelez la bonne fonction et le flag viendra à vous.
+  Connectez-vous à l'instance, récupérez votre wallet sur `/info`,
+  exploitez le contrat puis demandez le flag sur `/flag`.
+
+value: 500
+type: dynamic
+extra: { initial: 500, decay: 19, minimum: 100 }
+
+tags:
+  - easy
+
+files:
+  - dist/Challenge.sol
+
+state: visible
+version: "0.1"

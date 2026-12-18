@@ -1,0 +1,23 @@
+name: "KevinBank"
+author: "xotak"
+category: web
+description: |-
+  Après le Go, le stagiaire du crew Stay Hydrated est passé au Rust : « zéro `unsafe`, si ça compile c'est que c'est bon ». Voici le code source de KevinBank, la banque du crew.
+
+  Le flag a été découpé en trois morceaux.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+tags:
+  - medium
+
+files:
+  - dist/kevinbank_source_joueurs.zip
+
+state: visible
+version: "0.1"

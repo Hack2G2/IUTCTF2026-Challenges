@@ -1,0 +1,20 @@
+name: "Panel sur-hydraté"
+author: "xotak"
+category: web
+description: |-
+  Le crew Stay Hydrated gère ses victimes et la compta de Kevin depuis un panel codé par le stagiaire. Pas de login : « il est caché, personne le trouvera ».
+
+  On l'a trouvé. Récupérez la clé du serveur.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+tags:
+  - easy
+
+state: visible
+version: "0.1"

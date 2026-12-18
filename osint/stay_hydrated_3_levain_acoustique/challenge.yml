@@ -1,0 +1,28 @@
+name: "Stay Hydrated 3 - Levain acoustique"
+author: "xotak"
+category: osint
+description: |-
+  Ce message vocal a l'air absurde. Il ne l'est pas.
+
+  Les sites des personnages, le compte GitHub et les hébergeurs sont hors périmètre : pas d'attaque, de scan ni de bruteforce. Tout se résout en OSINT sur des sources publiques. Ne contactez aucune entreprise ni personne réelle.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+flags:
+  - IUTCTF{l3s_b1ps_3t41ent_l4_cl3}
+
+tags:
+  - medium
+
+requirements:
+  - "Stay Hydrated 2 - Le protocole Pigeon"
+
+next: "Stay Hydrated 4 - Reflet dans le reflet"
+
+state: visible
+version: "0.1"

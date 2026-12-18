@@ -1,0 +1,11 @@
+services:
+  anvil:
+    build: ./anvil
+  app:
+    build: ./app
+    ports:
+      - "8000:8000"
+    environment:
+      - FLAG
+    depends_on:
+      - anvil

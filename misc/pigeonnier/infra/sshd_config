@@ -1,0 +1,11 @@
+Port 2222
+HostKey /opt/ssh/etc/ssh_host_ed25519_key
+PidFile /tmp/sshd.pid
+PasswordAuthentication yes
+KbdInteractiveAuthentication no
+PubkeyAuthentication no
+PermitRootLogin no
+AllowUsers kevin
+MaxAuthTries 6
+LoginGraceTime 30
+Banner /opt/ssh/etc/banner.txt

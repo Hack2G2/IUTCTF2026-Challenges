@@ -1,0 +1,34 @@
+
+name: "LostDrive 1"
+author: "Alice"
+category: forensic
+description: "durant la perquisition d'un grand criminel, vous avez recupere une cle usb qu'il semble avoir efface, revelez en les _secrets_."
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+
+
+flags:
+  - IUTCTF{T3stD1sk_s@ved_m3_CGrenier_0n_T0p}
+
+tags:
+  - easy
+
+files:
+  - dist/driveimage.dd.7z
+
+
+
+next: "LostDrive 2"
+
+state: visible
+
+version: "0.1"
+
+
+

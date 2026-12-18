@@ -1,0 +1,23 @@
+name: "KevinCorp"
+author: "xotak"
+category: web
+description: |-
+  Après le Go et le Rust, Kevin veut du sérieux : Java et Spring Boot, « comme les banques ». Voici le code source de KevinCorp, l'intranet du crew. Le stagiaire est formel : Spring Security s'occupe de tout.
+
+  Le flag a été découpé en trois morceaux.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+tags:
+  - medium
+
+files:
+  - dist/kevincorp_source_joueurs.zip
+
+state: visible
+version: "0.1"

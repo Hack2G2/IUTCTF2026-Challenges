@@ -1,0 +1,28 @@
+name: "Stay Hydrated 2 - Le protocole Pigeon"
+author: "xotak"
+category: osint
+description: |-
+  Kevin a l'air important. Trouvez à qui il appartient, et ce que le club de son propriétaire préférerait oublier.
+
+  Les sites des personnages, le compte GitHub et les hébergeurs sont hors périmètre : pas d'attaque, de scan ni de bruteforce. Tout se résout en OSINT sur des sources publiques. Ne contactez aucune entreprise ni personne réelle.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+flags:
+  - IUTCTF{k3v1n_l3_d4f_d0xx3}
+
+tags:
+  - medium
+
+requirements:
+  - "Stay Hydrated 1 - « Recevé »"
+
+next: "Stay Hydrated 3 - Levain acoustique"
+
+state: visible
+version: "0.1"

@@ -1,0 +1,26 @@
+name: "Badgeuse"
+author: "Saegor"
+category: reverse
+description: |-
+  Kevin a codé lui-même la badgeuse de la salle serveur. Il est sûr que personne ne trouvera le code, il l'a "bien caché dans le programme".
+
+  Prouvez-lui le contraire.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+flags:
+  - IUTCTF{gh1dr4_c_3st_qu4nd_m3m3_pr4t1qu3}
+
+tags:
+  - easy
+
+files:
+  - dist/badgeuse
+
+state: visible
+version: "0.1"

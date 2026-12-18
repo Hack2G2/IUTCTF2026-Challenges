@@ -1,0 +1,13 @@
+body { margin: 0; background: #0b1d2a; color: #d7ecf5; font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
+header { display: flex; gap: 1rem; align-items: center; padding: 1.2rem 2rem; background: #102a3d; border-bottom: 2px solid #2bb3e6; }
+header h1 { margin: 0; color: #2bb3e6; letter-spacing: .2em; }
+header p { margin: .2rem 0 0; font-size: .85rem; opacity: .8; }
+.logo { font-size: 2.4rem; }
+main { max-width: 900px; margin: 0 auto; padding: 1rem 2rem 2rem; }
+h2 { color: #7fd4f5; border-bottom: 1px dashed #2bb3e6; padding-bottom: .3rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid #1d4560; }
+th { color: #7fd4f5; }
+tr.paye td { color: #6fdc8c; }
+.todo li { margin: .3rem 0; }
+footer { text-align: center; font-size: .8rem; opacity: .6; padding: 1rem; }

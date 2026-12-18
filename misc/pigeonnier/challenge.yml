@@ -1,0 +1,20 @@
+name: "Pigeonnier"
+author: "xotak"
+category: misc
+description: |-
+  Kevin a verrouillé son compte : « personne ne peut se connecter avec un mot de passe, c'est écrit `*` dans le fichier ». Son serveur tourne sous Alpine, avec un OpenSSH compilé maison. À jour ? Presque.
+
+  Le flag est dans `~/flag.txt`. Utilisateur : `kevin`.
+
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 19
+  minimum: 100
+
+tags:
+  - easy
+
+state: visible
+version: "0.1"
