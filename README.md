@@ -1,4 +1,6 @@
-# Challenges du CTF de l'IUT de Vannes - 2026
+# IUTCTF - Édition 2026
+
+> Challenges du CTF de l'IUT de Vannes - Édition 2026
 
 | Nom | Catégorie | Difficulté | Writeup |
 |-----|-----------|------------|---------|
